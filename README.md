@@ -8,10 +8,6 @@
 
 Converts an image into ASCII art and saves it back out as an image in the same file type. Pick a file in the Windows file explorer, pick where to save it, and it draws every pixel as a character on a black canvas.
 
-| Input | Output |
-|:---:|:---:|
-| ![input](docs/test.jpg) | ![output](docs/test_ascii.jpg) |
-
 ---
 
 ## Features
@@ -96,14 +92,14 @@ cl /nologo /EHsc /std:c++17 /MD /Zi /utf-8 ^
 
 ## How it works
 
-1. **Read** - every frame of the image is read in, animations are rebuilt into full frames
-2. **Scale** - the image is shrunk to 100 characters wide, and stretched 2x wide so the characters don't look squashed
-3. **Map** - each pixel's brightness is worked out and matched to a character, from least filled to most filled:
+1. Every frame of the image is read in, animations are rebuilt into full frames
+2. The image is shrunk to 100 characters wide, and stretched 2x wide so the characters don't look squashed
+3. Each pixel's brightness is worked out and matched to a character, from least filled to most filled:
    ```
     `^",:;Il!i~+_-?][}{1)(|\/tfjrxnuvczXYUJCLQ0OZmwqpdbkhao*#MW&8%B@$
    ```
-4. **Draw** - each row of characters is drawn in white Consolas onto a black canvas
-5. **Write** - the frames are saved in the same format as the input
+4. Eeach row of characters is drawn in white Consolas onto a black canvas
+5. The frames are saved in the same format as the input
 
 ---
 
