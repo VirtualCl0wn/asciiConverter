@@ -54,7 +54,6 @@ Cancelling either window closes the program without creating anything.
 - Windows 10 or 11
 - [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/) with the **Desktop development with C++** workload
 - [ImageMagick 7](https://imagemagick.org/script/download.php#windows) (Q16-HDRI, 64-bit)
-  - Tick **Install development headers and libraries for C and C++** in the installer
 
 ### Steps
 
